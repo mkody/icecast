@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.21
+FROM docker.io/library/alpine:3.22
 LABEL maintainer="gh@kdy.ch"
 
 COPY ./docker-entrypoint.sh /entrypoint.sh
