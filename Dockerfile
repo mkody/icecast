@@ -1,7 +1,7 @@
-FROM docker.io/library/alpine:3.24
+FROM docker.io/library/alpine:3.25
 LABEL maintainer="gh@kdy.ch"
 
-COPY ./docker-entrypoint.sh /entrypoint.sh
+COPY ./entrypoint.sh /entrypoint.sh
 
 RUN addgroup -S icecast && \
     adduser -S icecast && \
